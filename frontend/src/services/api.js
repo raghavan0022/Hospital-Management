@@ -18,7 +18,8 @@ api.interceptors.request.use(
   },
   (error) => {
     return Promise.reject(error);
-  }
+  }git add .
+
 );
 
 export default api;
